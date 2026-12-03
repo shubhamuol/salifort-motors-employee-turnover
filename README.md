@@ -122,6 +122,43 @@ Model predictions should support HR investigations and human decision-making, no
 
 ## Conclusion
 
+
+## Exploratory Data Analysis (EDA)
+
+### 1. Employee Turnover Distribution
+![Employee Turnover](images/turnover_distribution.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 3. Satisfaction Level vs Employee Turnover
+![Satisfaction](images/satisfaction_vs_turnover.png)
+
+### 4. Average Monthly Hours vs Employee Turnover
+![Monthly Hours](images/monthly_hours_vs_turnover.png)
+
+### 5. Number of Projects vs Employee Turnover
+![Projects](images/projects_vs_turnover.png)
+
+### 6. Years at Company vs Employee Turnover
+![Tenure](images/tenure_vs_turnover.png)
+
+### 7. Salary Level vs Employee Turnover
+![Salary](images/salary_vs_turnover.png)
+
+### 8. Department vs Employee Turnover
+![Department](images/department_vs_turnover.png)
+
+### 9. Promotion vs Employee Turnover
+![Promotion](images/promotion_vs_turnover.png)
+
+### 10. Last Evaluation vs Employee Turnover
+![Evaluation](images/evaluation_vs_turnover.png)
+
+### 11. Outlier Detection
+![Outlier Detection](images/outlier_detection.png)
+
+
 This project demonstrates an end-to-end data analytics workflow, covering data cleaning, exploratory data analysis, feature preparation, machine learning, model evaluation, and business recommendations.
 
 It demonstrates how data analytics and machine learning can support employee retention strategies and help organisations investigate workforce challenges.
