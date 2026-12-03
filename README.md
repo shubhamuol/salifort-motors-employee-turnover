@@ -123,6 +123,26 @@ Model predictions should support HR investigations and human decision-making, no
 ## Conclusion
 
 
+
+This project analysed employee turnover at Salifort Motors using Python and machine learning.
+
+Exploratory Data Analysis identified relationships between employee satisfaction, working hours, salary, project workload and employee turnover.
+
+A class-weighted Logistic Regression model was developed to identify employees who may be at risk of leaving.
+
+The selected model, using a classification threshold of 0.60, achieved:
+
+- Accuracy: 82.8%
+- Precision: 48.8%
+- Recall: 75.4%
+- F1-score: 59.2%
+- ROC-AUC: 0.848
+
+The analysis suggests that employee satisfaction, workload management, compensation and career development deserve attention when designing employee retention strategies.
+
+The model should be used as a decision-support tool, not as a basis for automatic employment decisions. Further validation and monitoring would be required before real-world implementation.
+
+**Tools & Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Logistic Regression, Jupyter Notebook.
 ## Exploratory Data Analysis (EDA)
 
 ### 1. Employee Turnover Distribution
